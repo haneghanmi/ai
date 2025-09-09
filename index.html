@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-[#fdf6e3] font-serif text-gray-800">
+
+  <!-- Navbar -->
+  <header class="fixed w-full bg-[#fdf6e3]/90 backdrop-blur-md shadow-sm z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center py-4 px-6">
+      <h2 class="text-2xl font-bold">MyBrand</h2>
+      <nav class="hidden md:flex gap-6 text-lg">
+        <a href="#features" class="hover:text-gray-600">Features</a>
+        <a href="#testimonials" class="hover:text-gray-600">Testimonials</a>
+        <a href="#contact" class="hover:text-gray-600">Contact</a>
+      </nav>
+      <a href="#signup" class="px-4 py-2 bg-gray-900 text-white rounded-xl hover:bg-gray-700 transition">Get Started</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative flex items-center justify-center text-center min-h-screen px-4">
+    <img src="https://source.unsplash.com/1600x900/?beige,minimal" alt="Hero Background" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-black/40"></div>
+    <div class="relative z-10 text-white max-w-3xl">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6">Modern Landing Page</h1>
+      <p class="text-lg md:text-xl mb-6">A beautiful, minimal, and mobile-friendly design built with Tailwind CSS.</p>
+      <a href="#features" class="px-6 py-3 bg-white text-gray-900 rounded-xl text-lg hover:bg-gray-200 transition">Explore Features</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-20 px-6 md:px-20 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-12">Our Features</h2>
+    <div class="grid gap-8 md:grid-cols-3">
+      <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2 text-center">
+        <div class="text-5xl mb-4">✨</div>
+        <h3 class="text-xl font-bold mb-2">Clean Design</h3>
+        <p>Minimal, elegant and easy-to-read layouts with simplicity at the core.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2 text-center">
+        <div class="text-5xl mb-4">⚡</div>
+        <h3 class="text-xl font-bold mb-2">Fast & Responsive</h3>
+        <p>Optimized to look great on mobile, tablet, and desktop devices.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2 text-center">
+        <div class="text-5xl mb-4">🔒</div>
+        <h3 class="text-xl font-bold mb-2">Secure & Reliable</h3>
+        <p>Built with performance and trust in mind, ready for production use.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-20 bg-[#f8f1de] px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-12">What Our Users Say</h2>
+      <div class="grid gap-8 md:grid-cols-3">
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <p class="mb-4">“This landing page template made my project look professional in no time!”</p>
+          <h4 class="font-semibold">— Sarah K.</h4>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <p class="mb-4">“Super easy to customize, mobile-friendly, and modern design.”</p>
+          <h4 class="font-semibold">— James L.</h4>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <p class="mb-4">“I love the simplicity and elegance. Perfect for startups.”</p>
+          <h4 class="font-semibold">— Anna M.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Signup -->
+  <section id="signup" class="py-20 px-6 text-center">
+    <h2 class="text-3xl font-bold mb-4">Stay Updated</h2>
+    <p class="mb-6">Subscribe to our newsletter to get the latest news and offers.</p>
+    <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-4">
+      <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-600" required>
+      <button type="submit" class="px-6 py-3 bg-gray-900 text-white rounded-xl hover:bg-gray-700 transition">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-gray-900 text-white py-10 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+      <p>© 2025 MyBrand. All rights reserved.</p>
+      <div class="flex gap-6 text-xl">
+        <a href="#" class="hover:text-gray-400">🌐</a>
+        <a href="#" class="hover:text-gray-400">🐦</a>
+        <a href="#" class="hover:text-gray-400">📸</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+
